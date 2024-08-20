@@ -1,4 +1,4 @@
-## Ingeniera de Requerimientos
+## Ingeniera de Requerimientos Semana Dos
 EJERCICIO 2.10
 
 ![2 10](https://github.com/user-attachments/assets/78148cf8-35b5-440f-ada0-b584d114575f)
